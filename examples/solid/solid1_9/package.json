@@ -8,7 +8,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "solid-js": "^1.9.3",
+    "solid-js": "^2.0.0",
     "spotnote": "workspace:*"
   },
   "devDependencies": {
